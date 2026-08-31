@@ -20,7 +20,7 @@ export default function Footer() {
             </p>
             <div className="flex gap-4">
               <a
-                href="[GitHub URL]"
+                href="https://snjy12.github.io/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-lg hover:bg-slate-800 dark:hover:bg-slate-900 transition-colors"
@@ -31,7 +31,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="[LinkedIn URL]"
+                href="https://www.linkedin.com/in/chaudharysanjaya/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-lg hover:bg-slate-800 dark:hover:bg-slate-900 transition-colors"
@@ -42,7 +42,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="mailto:[Your Email]"
+                href="mailto:sanjaay.c@gmail.com"
                 className="p-2 rounded-lg hover:bg-slate-800 dark:hover:bg-slate-900 transition-colors"
                 aria-label="Email"
               >
@@ -108,7 +108,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="pt-8 border-t border-slate-800 dark:border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
           <p>
-            © {currentYear} Sanjay Chaudhary. All rights reserved.
+            © {currentYear} Sanjaya Chaudhary. All rights reserved.
           </p>
           <p className="flex items-center gap-1">
             Built with <Heart className="w-4 h-4 text-red-500" /> using Next.js & TypeScript

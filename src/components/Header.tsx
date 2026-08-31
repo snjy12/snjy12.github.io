@@ -46,11 +46,8 @@ export default function Header() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-4 lg:px-8">
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5 flex items-center gap-2">
-            <span className="font-mono text-sm font-semibold tracking-wider text-slate-900 dark:text-slate-100 flex items-center gap-1.5 border border-slate-800 dark:border-slate-200 px-2 py-0.5 rounded">
-              SC<span className="text-blue-600 font-bold">.NET</span>
-            </span>
             <span className="text-[10px] uppercase tracking-widest text-slate-500 dark:text-slate-400 font-semibold hidden sm:inline-block">
-              Sanjay Chaudhary | Tokyo
+              Sanjaya Chaudhary | Osaka
             </span>
           </Link>
         </div>
@@ -94,11 +91,6 @@ export default function Header() {
       {mobileMenuOpen && (
         <div className="lg:hidden fixed inset-0 z-50 bg-white dark:bg-slate-950 px-6 py-6">
           <div className="flex items-center justify-between">
-            <Link href="/" className="-m-1.5 p-1.5">
-              <span className="font-mono text-sm font-semibold text-slate-900 dark:text-slate-100 border border-slate-800 dark:border-slate-200 px-2 py-0.5 rounded">
-                SC.NET
-              </span>
-            </Link>
             <button
               type="button"
               className="-m-2.5 rounded-md p-2.5 text-slate-700 dark:text-slate-300"
