@@ -46,7 +46,9 @@ export default function Header() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-4 lg:px-8">
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5 flex items-center gap-2">
-            <span className="text-[10px] uppercase tracking-widest text-slate-500 dark:text-slate-400 font-semibold hidden sm:inline-block">
+            <span className={`text-[10px] uppercase tracking-widest font-semibold hidden sm:inline-block ${
+              scrolled ? "text-slate-600 dark:text-slate-400" : "text-white/80"
+            }`}>
               Sanjaya Prasad Chaudhary | Japan
             </span>
           </Link>
@@ -54,7 +56,9 @@ export default function Header() {
         <div className="flex lg:hidden">
           <button
             type="button"
-            className="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-slate-700 dark:text-slate-300"
+            className={`-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 ${
+              scrolled ? "text-slate-700 dark:text-slate-300" : "text-white"
+            }`}
             onClick={() => setMobileMenuOpen(true)}
           >
             <span className="sr-only">Open main menu</span>
@@ -68,7 +72,11 @@ export default function Header() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100 px-3 py-1.5 rounded border border-slate-900 dark:border-slate-100 hover:bg-slate-950 hover:text-white dark:hover:bg-slate-100 dark:hover:text-slate-950 transition-all"
+                  className={`text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded border transition-all ${
+                    scrolled
+                      ? "text-slate-900 dark:text-slate-100 border-slate-900 dark:border-slate-100 hover:bg-slate-950 hover:text-white dark:hover:bg-slate-100 dark:hover:text-slate-950"
+                      : "text-white border-white/60 hover:bg-white/10"
+                  }`}
                 >
                   Contact
                 </Link>
@@ -78,7 +86,11 @@ export default function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors"
+                className={`text-xs font-semibold uppercase tracking-wider transition-colors ${
+                  scrolled
+                    ? "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                    : "text-white/75 hover:text-white"
+                }`}
               >
                 {item.name}
               </Link>

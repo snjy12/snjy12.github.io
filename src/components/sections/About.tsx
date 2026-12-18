@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code2, Database, Users, Globe, CheckCircle2 } from "lucide-react";
+import { Database, Users, Globe, CheckCircle2 } from "lucide-react";
 import Image from "next/image";
 
 export default function About() {
@@ -45,18 +45,14 @@ export default function About() {
             viewport={{ once: true }}
             className="space-y-6"
           >
-            {/* Professional photo placeholder */}
-            <div className="relative w-64 h-64 mx-auto lg:mx-0 rounded-2xl overflow-hidden border-4 border-slate-200 dark:border-slate-800 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-800 dark:to-slate-900">
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-slate-300 dark:bg-slate-700 flex items-center justify-center">
-                    <Code2 className="w-12 h-12 text-slate-600 dark:text-slate-400" />
-                  </div>
-                  <p className="text-sm font-medium text-slate-600 dark:text-slate-400">
-                    Professional Photo
-                  </p>
-                </div>
-              </div>
+            <div className="relative w-40 h-40 mx-auto lg:mx-0 rounded-2xl overflow-hidden border-4 border-white dark:border-slate-800 shadow-xl shadow-slate-900/10 ring-1 ring-blue-200 dark:ring-blue-900">
+              <Image
+                src="/images/sanjaya-chaudhary.jpg"
+                alt="Sanjaya Prasad Chaudhary"
+                width={100}
+                height={100}
+                className="h-full w-full object-cover"
+              />
             </div>
 
             <div className="space-y-4 text-slate-700 dark:text-slate-300">

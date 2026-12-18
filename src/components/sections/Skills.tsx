@@ -19,7 +19,6 @@ export default function Skills() {
         "C#",
         ".NET Core",
         ".NET Framework",
-        "C#",
         "RESTful APIs",
         "Microservices",
         "Database Design",
