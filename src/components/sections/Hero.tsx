@@ -6,13 +6,13 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#10251f] via-[#183b32] to-[#0d1b19]">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-blue-950 via-blue-900 to-blue-800">
       {/* Subtle grid background */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:28px_28px]"></div>
 
       {/* Japanese-inspired accent elements */}
-      <div className="absolute top-20 right-10 w-64 h-64 bg-emerald-400/10 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-20 left-10 w-96 h-96 bg-teal-300/10 rounded-full blur-3xl"></div>
+      <div className="absolute top-20 right-10 w-64 h-64 bg-sky-400/10 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-20 left-10 w-96 h-96 bg-blue-300/10 rounded-full blur-3xl"></div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center space-y-8">
@@ -24,7 +24,7 @@ export default function Hero() {
             className="flex justify-center"
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 bg-white/10 backdrop-blur-sm">
-              <MapPin className="w-4 h-4 text-emerald-300" />
+              <MapPin className="w-4 h-4 text-sky-300" />
               <span className="text-sm font-semibold text-white/90">
                 Based in Japan 🇯🇵
               </span>
@@ -41,7 +41,7 @@ export default function Hero() {
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white">
               Senior Full-Stack Engineer
             </h1>
-            <p className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-emerald-100 max-w-4xl mx-auto">
+            <p className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-blue-100 max-w-4xl mx-auto">
               Building Reliable Systems for Real-World Business
             </p>
           </motion.div>
@@ -53,7 +53,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="space-y-2"
           >
-            <p className="text-lg sm:text-xl text-emerald-100/70 font-light">
+            <p className="text-lg sm:text-xl text-blue-100/90 font-light">
               10年以上の経験を持つ .NET Core / Next.js エンジニア
             </p>
           </motion.div>
@@ -105,18 +105,19 @@ export default function Hero() {
           >
             <Link
               href="/#projects"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-emerald-300 text-slate-950 font-semibold hover:bg-emerald-200 transition-all shadow-lg shadow-emerald-950/20 hover:shadow-xl group"
+              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg bg-sky-300 text-blue-950 font-semibold hover:bg-sky-200 transition-all shadow-lg shadow-blue-950/20 hover:shadow-xl group"
             >
               View My Work
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Link>
-            <Link
-              href="#"
+            <a
+              href="/cv/CV_Sanjaya_Prasad_Chaudhary_Engineer.pdf"
+              download
               className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg border border-white/25 bg-white/5 text-white font-semibold hover:bg-white/10 transition-all"
             >
               <Download className="w-4 h-4" />
               Download Resume
-            </Link>
+            </a>
             <Link
               href="/#contact"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg border border-white/15 text-slate-200 font-semibold hover:border-white/40 hover:bg-white/5 transition-all"

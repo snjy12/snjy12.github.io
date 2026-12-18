@@ -19,36 +19,18 @@ const navigation = [
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   useEffect(() => {
     setMobileMenuOpen(false);
   }, [pathname]);
 
   return (
-    <header
-      className={`sticky top-0 z-50 transition-all duration-300 border-b ${
-        scrolled
-          ? "bg-white/95 dark:bg-slate-950/95 backdrop-blur-md border-slate-200 dark:border-slate-800 shadow-sm"
-          : "bg-[#10251f] border-[#10251f]"
-      }`}
-    >
+    <header className="sticky top-0 z-50 border-b border-blue-950 bg-blue-900 shadow-sm">
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-4 lg:px-8">
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5 flex items-center gap-2">
-            <span className={`text-[10px] uppercase tracking-widest font-semibold hidden sm:inline-block ${
-              scrolled ? "text-slate-600 dark:text-slate-400" : "text-white/80"
-            }`}>
+            <span className="text-[10px] uppercase tracking-widest font-semibold hidden sm:inline-block text-white/85">
               Sanjaya Prasad Chaudhary | Japan
             </span>
           </Link>
@@ -56,9 +38,7 @@ export default function Header() {
         <div className="flex lg:hidden">
           <button
             type="button"
-            className={`-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 ${
-              scrolled ? "text-slate-700 dark:text-slate-300" : "text-white"
-            }`}
+            className="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-white"
             onClick={() => setMobileMenuOpen(true)}
           >
             <span className="sr-only">Open main menu</span>
@@ -72,11 +52,7 @@ export default function Header() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className={`text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded border transition-all ${
-                    scrolled
-                      ? "text-slate-900 dark:text-slate-100 border-slate-900 dark:border-slate-100 hover:bg-slate-950 hover:text-white dark:hover:bg-slate-100 dark:hover:text-slate-950"
-                      : "text-white border-white/60 hover:bg-white/10"
-                  }`}
+                  className="text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded border border-white/60 text-white transition-all hover:bg-white/10"
                 >
                   Contact
                 </Link>
@@ -86,11 +62,7 @@ export default function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className={`text-xs font-semibold uppercase tracking-wider transition-colors ${
-                  scrolled
-                    ? "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
-                    : "text-white/75 hover:text-white"
-                }`}
+                className="text-xs font-semibold uppercase tracking-wider text-white/85 transition-colors hover:text-white"
               >
                 {item.name}
               </Link>

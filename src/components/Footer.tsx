@@ -5,13 +5,13 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-slate-900 dark:bg-black text-slate-300 dark:text-slate-400">
+    <footer className="bg-blue-900 text-blue-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <span className="font-mono text-sm font-semibold tracking-wider text-slate-100 border border-slate-100 px-2 py-0.5 rounded">
+              <span className="font-mono text-sm font-semibold tracking-wider text-white border border-blue-200 px-2 py-0.5 rounded">
                 SC<span className="text-blue-400">.NET</span>
               </span>
             </div>
@@ -23,7 +23,7 @@ export default function Footer() {
                 href="https://github.com/snjy12"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg hover:bg-slate-800 dark:hover:bg-slate-900 transition-colors"
+                className="p-2 rounded-lg hover:bg-blue-800 transition-colors"
                 aria-label="GitHub"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -34,7 +34,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/in/chaudharysanjaya/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg hover:bg-slate-800 dark:hover:bg-slate-900 transition-colors"
+                className="p-2 rounded-lg hover:bg-blue-800 transition-colors"
                 aria-label="LinkedIn"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -43,7 +43,7 @@ export default function Footer() {
               </a>
               <a
                 href="mailto:sanjaay.c@gmail.com"
-                className="p-2 rounded-lg hover:bg-slate-800 dark:hover:bg-slate-900 transition-colors"
+                className="p-2 rounded-lg hover:bg-blue-800 transition-colors"
                 aria-label="Email"
               >
                 <Mail className="w-5 h-5" />
@@ -53,27 +53,27 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-wider text-slate-100 mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-white mb-4">
               Quick Links
             </h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/#about" className="hover:text-slate-100 transition-colors">
+                <Link href="/#about" className="hover:text-white transition-colors">
                   About
                 </Link>
               </li>
               <li>
-                <Link href="/#experience" className="hover:text-slate-100 transition-colors">
+                <Link href="/#experience" className="hover:text-white transition-colors">
                   Experience
                 </Link>
               </li>
               <li>
-                <Link href="/#projects" className="hover:text-slate-100 transition-colors">
+                <Link href="/#projects" className="hover:text-white transition-colors">
                   Projects
                 </Link>
               </li>
               <li>
-                <Link href="/#skills" className="hover:text-slate-100 transition-colors">
+                <Link href="/#skills" className="hover:text-white transition-colors">
                   Skills
                 </Link>
               </li>
@@ -82,22 +82,22 @@ export default function Footer() {
 
           {/* More Links */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-wider text-slate-100 mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-white mb-4">
               More
             </h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/#architecture" className="hover:text-slate-100 transition-colors">
+                <Link href="/#architecture" className="hover:text-white transition-colors">
                   Architecture
                 </Link>
               </li>
               <li>
-                <Link href="/#blog" className="hover:text-slate-100 transition-colors">
+                <Link href="/#blog" className="hover:text-white transition-colors">
                   Blog
                 </Link>
               </li>
               <li>
-                <Link href="/#contact" className="hover:text-slate-100 transition-colors">
+                <Link href="/#contact" className="hover:text-white transition-colors">
                   Contact
                 </Link>
               </li>
@@ -106,7 +106,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom */}
-        <div className="pt-8 border-t border-slate-800 dark:border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+        <div className="pt-8 border-t border-blue-800 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
           <p>
             © {currentYear} Sanjaya Prasad Chaudhary. All rights reserved.
           </p>
