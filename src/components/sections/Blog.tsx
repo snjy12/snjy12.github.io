@@ -3,43 +3,9 @@
 import { motion } from "framer-motion";
 import { Calendar, Clock, ArrowRight } from "lucide-react";
 import Link from "next/link";
+import { articles } from "@/data/articles";
 
 export default function Blog() {
-  const articles = [
-    {
-      slug: "aspnet-mvc-vs-core",
-      title: "ASP.NET MVC vs ASP.NET Core: An Enterprise Migration Perspective",
-      date: "2026-08-15",
-      category: "Frameworks",
-      readTime: "8 min read",
-      summary: "Key architectural differences, migration benefits, and step-by-step strategies for transitioning legacy enterprise applications from ASP.NET MVC to .NET Core.",
-    },
-    {
-      slug: "sql-server-query-optimization",
-      title: "SQL Server Query Optimization: Lessons from the Field",
-      date: "2026-07-28",
-      category: "Databases",
-      readTime: "10 min read",
-      summary: "Practical database optimization techniques including index design, parameter sniffing fixes, execution plan analysis, and avoiding nested loops in enterprise environments.",
-    },
-    {
-      slug: "stored-procedures-vs-app-logic",
-      title: "Stored Procedures vs. Application Logic: Designing the Data Layer",
-      date: "2026-06-12",
-      category: "Architecture",
-      readTime: "7 min read",
-      summary: "An in-depth debate on where business logic should reside. Balancing the performance of SQL execution against code maintainability, version control, and testability.",
-    },
-    {
-      slug: "working-in-japan-software-engineer",
-      title: "Working as a Software Engineer in Japan: Culture & Process",
-      date: "2026-05-20",
-      category: "Career",
-      readTime: "6 min read",
-      summary: "Insights into the Japanese software development ecosystem, corporate communication flow, structured testing processes, and navigating the cultural landscape as an international engineer.",
-    }
-  ];
-
   return (
     <section id="blog" className="py-24 bg-slate-50 dark:bg-slate-900/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -95,7 +61,7 @@ export default function Blog() {
 
               <div className="pt-6">
                 <Link
-                  href={`/blog/${article.slug}`}
+                  href={`/blog/${article.slug}/`}
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 group"
                 >
                   Read Article
