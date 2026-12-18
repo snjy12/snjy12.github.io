@@ -40,7 +40,7 @@ export default function Header() {
       className={`sticky top-0 z-50 transition-all duration-300 border-b ${
         scrolled
           ? "bg-white/95 dark:bg-slate-950/95 backdrop-blur-md border-slate-200 dark:border-slate-800 shadow-sm"
-          : "bg-transparent border-transparent"
+          : "bg-[#10251f] border-[#10251f]"
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-4 lg:px-8">

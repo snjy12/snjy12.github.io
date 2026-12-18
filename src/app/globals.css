@@ -1,17 +1,19 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-slate-50: #f7f8f6;
   --color-slate-100: #edf0ec;
   --color-slate-200: #d8ded8;
   --color-slate-300: #bdc9c1;
-  --color-slate-400: #91a096;
-  --color-slate-500: #69796f;
-  --color-slate-600: #506056;
-  --color-slate-700: #3c4b42;
-  --color-slate-800: #29382f;
-  --color-slate-900: #1b2a22;
-  --color-slate-950: #101b16;
+  --color-slate-400: #687b70;
+  --color-slate-500: #53675a;
+  --color-slate-600: #41534a;
+  --color-slate-700: #314238;
+  --color-slate-800: #243329;
+  --color-slate-900: #19251e;
+  --color-slate-950: #111a14;
 
   --color-blue-50: #eaf5f1;
   --color-blue-100: #d6ebe3;
