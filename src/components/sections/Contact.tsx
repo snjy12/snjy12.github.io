@@ -65,14 +65,14 @@ export default function Contact() {
                 <Mail className="w-6 h-6 text-blue-600 dark:text-blue-400 flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="font-bold text-slate-900 dark:text-slate-100 mb-1">Email</h3>
-                  <p className="text-slate-600 dark:text-slate-400">[Your email address here]</p>
+                  <p className="text-slate-600 dark:text-slate-400">sanjaay.c@gmail.com</p>
                 </div>
               </div>
 
               <div className="flex items-start gap-4 p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
                 <div className="flex gap-4 w-full">
                   <a
-                    href="[GitHub URL]"
+                    href="https://github.com/snjy12"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-slate-900 dark:hover:border-slate-100 transition-colors"
@@ -83,7 +83,7 @@ export default function Contact() {
                     <span className="font-semibold">GitHub</span>
                   </a>
                   <a
-                    href="[LinkedIn URL]"
+                    href="https://www.linkedin.com/in/chaudharysanjaya/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-slate-900 dark:hover:border-slate-100 transition-colors"

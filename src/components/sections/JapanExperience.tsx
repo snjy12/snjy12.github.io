@@ -47,7 +47,7 @@ export default function JapanExperience() {
 
             <div className="relative z-20 space-y-4">
               <span className="font-mono text-xs font-bold uppercase tracking-wider text-blue-400">
-                Tokyo / Osaka Local Experience
+                Japan-Based Engineering Experience
               </span>
               <h3 className="text-3xl font-bold text-white">
                 Bridging International Practices with Local Engineering Projects

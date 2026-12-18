@@ -61,12 +61,12 @@ export default function About() {
 
             <div className="space-y-4 text-slate-700 dark:text-slate-300">
               <p className="text-lg leading-relaxed">
-                I'm not only a programmer but someone who understands the complete software development lifecycle.
-                With over 10 years of experience, I've worked across the entire stack of enterprise application development.
+                I am a Senior Full-Stack Developer and Project Lead with over 10 years of experience designing,
+                architecting and delivering enterprise software solutions.
               </p>
               <p className="leading-relaxed">
-                My expertise spans requirement analysis through deployment and long-term maintenance. I focus on building
-                systems that are not only functional today but maintainable for years to come.
+                My expertise spans .NET Core / C# backend engineering, Next.js and TypeScript frontend development,
+                and SQL Server database management. I bridge business objectives, user experience and technical architecture.
               </p>
             </div>
 

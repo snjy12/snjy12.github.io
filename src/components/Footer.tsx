@@ -16,11 +16,11 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm leading-relaxed mb-4">
-              Senior .NET Engineer with 10+ years of experience building reliable enterprise systems using C#, ASP.NET, and SQL Server. Currently working in Japan.
+              Senior Full-Stack Engineer and Project Lead with over 10 years of experience building enterprise systems using .NET Core, C#, Next.js, TypeScript, and SQL Server.
             </p>
             <div className="flex gap-4">
               <a
-                href="https://snjy12.github.io/"
+                href="https://github.com/snjy12"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-lg hover:bg-slate-800 dark:hover:bg-slate-900 transition-colors"
@@ -108,7 +108,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="pt-8 border-t border-slate-800 dark:border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
           <p>
-            © {currentYear} Sanjaya Chaudhary. All rights reserved.
+            © {currentYear} Sanjaya Prasad Chaudhary. All rights reserved.
           </p>
           <p className="flex items-center gap-1">
             Built with <Heart className="w-4 h-4 text-red-500" /> using Next.js & TypeScript

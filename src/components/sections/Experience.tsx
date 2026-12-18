@@ -6,56 +6,116 @@ import { Briefcase, MapPin, Calendar, Award } from "lucide-react";
 export default function Experience() {
   const experiences = [
     {
-      role: "Project Lead / Senior Software Engineer",
-      company: "Enterprise Software Solution & Integration",
-      dates: "2015 — Present",
-      location: "Japan 🇯🇵",
+      role: "Programmer",
+      company: "DACS Co. Ltd.",
+      dates: "Apr 2025 — Present",
+      location: "Japan",
       responsibilities: [
-        "Lead a development team of [Add team size here] software engineers, orchestrating task division and feature implementation",
-        "Design and develop robust enterprise applications in the healthcare, billing, and system integration sectors",
-        "Analyze complex business requirements and convert them into maintainable system architectures",
-        "Perform detailed code reviews, maintaining clean standards across the codebase and mentoring junior developers",
-        "Coordinate project tasks, communicate directly with clients and stakeholders on requirements, and deliver updates",
-        "Troubleshoot business-critical production issues and perform query optimization on multi-terabyte SQL Server databases"
+        "Develop software initiatives for enterprise clients in Japan using modern web technologies",
+        "Build maintainable, secure backend services and API architectures for high-throughput applications",
+        "Collaborate with cross-functional, multicultural teams on-site to align requirements and deliver quality solutions"
+      ],
+      technologies: [
+        "C#",
+        ".NET Core",
+        "Next.js",
+        "TypeScript",
+        "REST APIs",
+        "SQL Server",
+        "Git"
+      ],
+      achievements: [
+        "Contributing to enterprise software delivery in an on-site Japanese engineering environment",
+        "Building secure and maintainable backend services for business-critical applications"
+      ]
+    },
+    {
+      role: "Full-stack Developer",
+      company: "SKYPOND TECH LLC",
+      dates: "Oct 2023 — Feb 2025",
+      location: "Remote",
+      responsibilities: [
+        "Architected end-to-end full-stack applications using .NET Core and modern frontend frameworks",
+        "Optimized database queries and API responses to reduce load times and improve application performance",
+        "Translated complex product requirements into clean implementation code in an Agile remote environment"
+      ],
+      technologies: [
+        "C#",
+        ".NET Core",
+        "Next.js",
+        "React",
+        "TypeScript",
+        "SQL Server",
+        "REST APIs"
+      ],
+      achievements: [
+        "Improved application performance through database and API optimization",
+        "Delivered full-stack features while collaborating with remote product stakeholders"
+      ]
+    },
+    {
+      role: "Project Lead",
+      company: "Percoid IT Solutions",
+      dates: "Feb 2019 — Nov 2024",
+      location: "Nepal",
+      responsibilities: [
+        "Led project delivery and coordinated development team execution",
+        "Defined technical implementation approaches and participated in architectural decisions",
+        "Mentored developers and reviewed code to maintain engineering quality"
       ],
       technologies: [
         "C#",
         ".NET",
-        "ASP.NET MVC",
-        "ASP.NET Web Forms",
-        "ASP.NET Web API",
         "SQL Server",
-        "JavaScript",
-        "Git",
-        "SVN"
+        "REST APIs",
+        "Agile",
+        "Git"
       ],
       achievements: [
-        "Modernized legacy ASP.NET Web Forms applications to modern REST API layers, reducing system maintenance cost by [Add performance improvement here]",
-        "Led database refactoring and query optimization campaigns, speeding up report generation time by [Add performance improvement here] for a system serving offline and online clinics",
-        "Delivered billing workflows integration that processes transaction volumes totaling [Add measurable result here] monthly without latency regressions"
+        "Led a development team across enterprise software projects",
+        "Connected business requirements, technical delivery and team execution"
       ]
     },
     {
-      role: "Senior .NET Developer",
-      company: "Consulting & Enterprise Business Systems",
-      dates: "2013 — 2015",
-      location: "International / Remote",
+      role: "Programmer / .NET Developer",
+      company: "Percoid IT Solutions",
+      dates: "Feb 2015 — Nov 2024",
+      location: "Kathmandu, Nepal",
       responsibilities: [
-        "Designed and authored Web API endpoints and integrations with third-party web services",
-        "Created complex stored procedures, triggers, custom functions, and optimized execution plans in SQL Server",
-        "Developed responsive frontends using HTML5, CSS3, JavaScript, and jQuery for back-office systems"
+        "Developed enterprise applications and database-backed business workflows",
+        "Designed SQL Server data structures and maintained application APIs",
+        "Delivered and maintained software in a full-time engineering role"
       ],
       technologies: [
         "C#",
-        "ASP.NET Web API",
+        ".NET",
+        "ASP.NET",
         "SQL Server",
-        "jQuery",
-        "REST APIs",
-        "Visual Studio"
+        "HTML",
+        "JavaScript"
       ],
       achievements: [
-        "Integrated billing APIs with custom transaction verification pipelines, improving transaction error handling reliability by [Add measurable result here]",
-        "Built enterprise dashboard using ASP.NET MVC and jQuery that is used by over [Add number of users here] administrators daily"
+        "Built hands-on experience across backend, database and web application development",
+        "Progressed from .NET Developer to Programmer and Project Lead"
+      ]
+    },
+    {
+      role: "Programming Supervisor",
+      company: "IT Training Nepal",
+      dates: "Jan 2014 — Aug 2014",
+      location: "Kathmandu, Nepal",
+      responsibilities: [
+        "Provided hands-on programming guidance for entry-level developers",
+        "Led technical onboarding and supported practical learning activities"
+      ],
+      technologies: [
+        "Programming Fundamentals",
+        "Software Development",
+        "Technical Training"
+      ],
+      achievements: [
+        "Promoted from Intern to Supervisor",
+        "Supported the technical growth of entry-level developers"
       ]
     }
   ];

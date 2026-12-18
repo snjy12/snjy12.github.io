@@ -47,7 +47,7 @@ export default function Projects() {
         "Implementing role-based access control for different user types (admins, doctors, nurses, staff)"
       ],
       myContribution:
-        "Led backend and database development, implemented critical workflows, and ensured system reliability. [Add specific measurable outcomes when available]",
+        "Led backend and database development, implemented critical workflows, and ensured system reliability.",
       confidential: true
     },
     {
@@ -91,7 +91,7 @@ export default function Projects() {
         "Implementing comprehensive error logging for debugging production issues"
       ],
       myContribution:
-        "Developed the API integration layer, wrote complex stored procedures for billing calculations, and optimized database performance. [Add specific performance improvements when available]",
+        "Developed the API integration layer, wrote complex stored procedures for billing calculations, and optimized database performance.",
       confidential: true
     },
     {
@@ -136,7 +136,7 @@ export default function Projects() {
         "Ensuring system performance with growing user base"
       ],
       myContribution:
-        "Contributed to system architecture, implemented core features, and optimized database performance. [Add specific metrics when available]",
+        "Contributed to system architecture, implemented core features, and optimized database performance.",
       confidential: true
     }
   ];

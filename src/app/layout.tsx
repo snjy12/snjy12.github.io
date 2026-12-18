@@ -13,31 +13,34 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sanjay Chaudhary | Senior .NET Engineer | C# Developer in Japan",
-  description: "10+ years building reliable enterprise software with .NET, C#, ASP.NET, and SQL Server. Senior Software Engineer and Project Lead currently working in Japan.",
+  title: "Sanjaya Prasad Chaudhary | Senior Full-Stack Engineer | Project Lead",
+  description: "Project Lead and Senior Full-Stack Engineer with over 10 years of experience in .NET Core, C#, Next.js, TypeScript, SQL Server, and enterprise software delivery.",
   keywords: [
-    "Senior .NET Developer Japan",
-    "C# Developer Japan",
-    "ASP.NET Developer",
+    "Senior Full-Stack Developer",
+    ".NET Core Developer",
+    "C# Developer",
+    "Next.js Developer",
+    "TypeScript Developer",
     "SQL Server Developer",
     "Senior Software Engineer Japan",
     ".NET Engineer",
     "Enterprise Software Developer",
-    "Project Lead"
+    "Technical Project Lead",
+    "Sanjaya Prasad Chaudhary"
   ],
-  authors: [{ name: "Sanjay Chaudhary" }],
+  authors: [{ name: "Sanjaya Prasad Chaudhary" }],
   openGraph: {
     type: "website",
     locale: "en_US",
     alternateLocale: "ja_JP",
-    title: "Sanjay Chaudhary | Senior .NET Engineer",
-    description: "10+ years of engineering experience building enterprise systems with .NET, C#, and SQL Server",
-    siteName: "Sanjay Chaudhary Portfolio",
+    title: "Sanjaya Prasad Chaudhary | Senior Full-Stack Engineer",
+    description: "Over 10 years of experience building enterprise systems with .NET Core, C#, Next.js, TypeScript, and SQL Server",
+    siteName: "Sanjaya Prasad Chaudhary Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sanjay Chaudhary | Senior .NET Engineer",
-    description: "10+ years building reliable enterprise software with .NET, C#, ASP.NET, and SQL Server",
+    title: "Sanjaya Prasad Chaudhary | Senior Full-Stack Engineer",
+    description: "Over 10 years of experience building reliable enterprise software with .NET Core, Next.js, and SQL Server",
   },
 };
 

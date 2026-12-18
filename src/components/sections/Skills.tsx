@@ -17,8 +17,12 @@ export default function Skills() {
       icon: Server,
       skills: [
         "C#",
-        ".NET",
         ".NET Core",
+        ".NET Framework",
+        "C#",
+        "RESTful APIs",
+        "Microservices",
+        "Database Design",
         "ASP.NET",
         "ASP.NET MVC",
         "ASP.NET Web Forms",
@@ -45,6 +49,10 @@ export default function Skills() {
         "HTML5",
         "CSS3",
         "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Tailwind CSS",
         "jQuery",
         "Responsive Web Design"
       ]

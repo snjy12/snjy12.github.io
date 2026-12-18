@@ -39,10 +39,10 @@ export default function Hero() {
             className="space-y-4"
           >
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
-              Senior .NET Engineer
+              Senior Full-Stack Engineer
             </h1>
             <p className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-slate-700 dark:text-slate-300 max-w-4xl mx-auto">
-              Building Systems That Businesses Can Rely On
+              Building Reliable Systems for Real-World Business
             </p>
           </motion.div>
 
@@ -54,7 +54,7 @@ export default function Hero() {
             className="space-y-2"
           >
             <p className="text-lg sm:text-xl text-slate-600 dark:text-slate-400 font-light">
-              10年以上のソフトウェア開発経験を持つ .NET / C# エンジニア
+              10年以上の経験を持つ .NET Core / Next.js エンジニア
             </p>
           </motion.div>
 
@@ -65,8 +65,8 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-3xl mx-auto leading-relaxed"
           >
-            I design and develop reliable enterprise applications using C#, .NET, ASP.NET and Microsoft SQL Server,
-            with experience leading development teams and delivering business-critical systems.
+            I design and deliver enterprise applications using C#, .NET Core, Next.js, TypeScript and Microsoft SQL Server,
+            from technical architecture and database design through implementation, team leadership and delivery.
           </motion.p>
 
           {/* Stats */}
@@ -78,7 +78,7 @@ export default function Hero() {
           >
             {[
               { label: "Years Experience", value: "10+" },
-              { label: "Specialization", value: ".NET" },
+              { label: "Specialization", value: "Full-Stack" },
               { label: "Role", value: "Project Lead" },
               { label: "Location", value: "Japan 🇯🇵" },
             ].map((stat, index) => (

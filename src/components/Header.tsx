@@ -47,7 +47,7 @@ export default function Header() {
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5 flex items-center gap-2">
             <span className="text-[10px] uppercase tracking-widest text-slate-500 dark:text-slate-400 font-semibold hidden sm:inline-block">
-              Sanjaya Chaudhary | Osaka
+              Sanjaya Prasad Chaudhary | Japan
             </span>
           </Link>
         </div>
